@@ -1,0 +1,17 @@
+/workspace/src/main/java/com/weavers/vrt/VisualRegressionTester.java
+/workspace/src/main/java/com/weavers/vrt/api/FigmaApi.java
+/workspace/src/main/java/com/weavers/vrt/api/FigmaService.java
+/workspace/src/main/java/com/weavers/vrt/browser/ScreenshotCapturer.java
+/workspace/src/main/java/com/weavers/vrt/client/FigmaApiClient.java
+/workspace/src/main/java/com/weavers/vrt/client/FigmaResponse.java
+/workspace/src/main/java/com/weavers/vrt/comparator/ImageComparator.java
+/workspace/src/main/java/com/weavers/vrt/config/FigmaConfig.java
+/workspace/src/main/java/com/weavers/vrt/config/VrtConfig.java
+/workspace/src/main/java/com/weavers/vrt/image/ImageComparisonService.java
+/workspace/src/main/java/com/weavers/vrt/model/ComparisonResult.java
+/workspace/src/main/java/com/weavers/vrt/model/FigmaFile.java
+/workspace/src/main/java/com/weavers/vrt/model/FigmaImageNode.java
+/workspace/src/main/java/com/weavers/vrt/model/ImageDifference.java
+/workspace/src/main/java/com/weavers/vrt/report/ReportGenerator.java
+/workspace/src/main/java/com/weavers/vrt/selenium/ScreenshotService.java
+/workspace/src/main/java/com/weavers/vrt/util/FileUtils.java
