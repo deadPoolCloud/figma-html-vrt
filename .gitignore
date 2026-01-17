@@ -1,60 +1,47 @@
-# ======================
-# Build Directories
-# ======================
+```
+# Java/Maven build artifacts
 target/
-build/
+*.class
+*.jar
+*.war
+*.ear
 
-# ======================
-# Screenshots (Only baseline should be committed)
-# ======================
-/screenshots/current/
-/screenshots/diff/
+# Dependencies
+lib/
 
-# Do NOT ignore baseline — it's your source of truth!
-# /screenshots/baseline/  ← intentionally NOT ignored
-
-# ======================
-# Maven Wrapper (keep the JAR, ignore everything else)
-# ======================
-.mvn/
-!/.mvn/wrapper/maven-wrapper.jar
-
-# ======================
-# IntelliJ IDEA
-# ======================
+# IDE files
 .idea/
-*.iws
 *.iml
 *.ipr
-
-# ======================
-# Eclipse
-# ======================
-.classpath
-.project
-.settings/
-.factorypath
-.apt_generated
-.springBeans
-.sts4-cache
-
-# ======================
-# VS Code
-# ======================
+*.iws
 .vscode/
 
-# ======================
-# NetBeans
-# ======================
-/nbproject/private/
-/nbbuild/
-/nbdist/
-/.nb-gradle/
+# Logs
+*.log
 
-# ======================
-# OS & Editors
-# ======================
+# Temporary files
+*.tmp
+*.temp
+*.backup
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS files
 .DS_Store
 Thumbs.db
-*.swp
-*~
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Python (if mixed project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+```
